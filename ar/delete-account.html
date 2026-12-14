@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>حذف حسابك · Raseed</title>
+<meta name="description" content="حذف حسابك for Raseed — رصيد: Budget &amp; Spending."/>
+<style>
+  :root {
+    --bg: #F7F3EA; --card: #FFFFFF; --text: #10231D; --muted: #5B6A63;
+    --border: #E4DCCB; --soft: #F1ECE1; --primary: #0E5A47; --primary-ink: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, sans-serif;
+    font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  .site-header { border-bottom: 1px solid var(--border); background: rgba(247, 243, 234, .92);
+    position: sticky; top: 0; backdrop-filter: blur(8px); z-index: 10; }
+  .header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; }
+  .brand-mark { width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: var(--primary-ink);
+    display: grid; place-items: center; font-size: 18px; font-weight: 800; line-height: 1; flex: none; }
+  .brand-name { font-size: 17px; letter-spacing: -.2px; }
+  .nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .nav a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 650; padding: 7px 10px; border-radius: 999px; }
+  .nav a:hover { color: var(--text); background: var(--soft); }
+  .nav a[aria-current="page"] { color: var(--primary); background: #E7F0EC; }
+  .nav a.lang-switch { color: var(--primary); border: 1px solid var(--border); background: var(--card); }
+  main { padding: 36px 0 48px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 34px 38px;
+    box-shadow: 0 10px 30px rgba(16, 35, 29, .05); }
+  h1 { font-size: clamp(26px, 4vw, 34px); line-height: 1.25; letter-spacing: -.5px; margin: 0 0 8px; }
+  h2 { font-size: 20px; line-height: 1.35; margin: 30px 0 10px; letter-spacing: -.2px; }
+  h3 { font-size: 17px; margin: 22px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px; padding-inline-start: 24px; }
+  li { margin: 6px 0; }
+  a { color: var(--primary); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+    background: var(--soft); padding: 1px 5px; border-radius: 6px; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--border); border-radius: 14px; }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; line-height: 1.55; }
+  th { text-align: start; background: var(--bg); font-size: 12.5px; letter-spacing: .2px; text-transform: uppercase; color: var(--muted); }
+  th, td { padding: 11px 13px; vertical-align: top; border-bottom: 1px solid var(--soft); }
+  tr:last-child td { border-bottom: 0; }
+  .hero { text-align: center; padding: 20px 0 6px; }
+  .hero p { color: var(--muted); max-width: 640px; margin: 0 auto 22px; }
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 24px 0 8px; text-align: start; }
+  .link-card { display: block; text-decoration: none; color: var(--text); background: var(--bg);
+    border: 1px solid var(--border); border-radius: 16px; padding: 18px 18px; }
+  .link-card:hover { border-color: var(--primary); }
+  .link-card strong { display: block; color: var(--primary); font-size: 16px; margin-bottom: 2px; }
+  .link-card span { color: var(--muted); font-size: 13.5px; }
+  .lang-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+  .pill { display: inline-block; background: var(--primary); color: var(--primary-ink); text-decoration: none;
+    font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; }
+  .site-footer { border-top: 1px solid var(--border); padding: 24px 0 34px; color: var(--muted); font-size: 13px; text-align: center; }
+  .site-footer p { margin: 4px 0; }
+  @media (max-width: 620px) {
+    .card { padding: 24px 20px; border-radius: 18px; }
+    .header-row { padding-top: 10px; padding-bottom: 10px; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" dir="rtl">
+        <span class="brand-mark" aria-hidden="true">ر</span>
+        <span class="brand-name">رصيد · Raseed</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../ar/privacy.html">سياسة الخصوصية</a>
+        <a href="../ar/terms.html">شروط الاستخدام</a>
+        <a href="../ar/delete-account.html" aria-current="page">حذف الحساب</a>
+        <a class="lang-switch" href="../delete-account.html" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+<main class="wrap">
+  <article class="card">
+<h1>حذف حسابك في رصيد</h1>
+<p>يمكنك حذف حسابك في رصيد وكل بياناتك في أي وقت، من التطبيق أو دون الحاجة إلى تثبيته.</p>
+<h2>من التطبيق (الأسرع)</h2>
+<ol>
+<li>افتح رصيد، ثم اذهب إلى <strong>المزيد ← الخصوصية والبيانات ← حذف حسابي</strong>.</li>
+<li>أكّد الحذف بـ Face ID، أو استخدم رمزًا عبر البريد بدلًا من ذلك.</li>
+<li>يُحذف حسابك فورًا.</li>
+</ol>
+<h2>دون التطبيق</h2>
+<p>أرسل رسالة إلى <strong><a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a></strong> <strong>من عنوان البريد الذي تسجّل الدخول به</strong>، واكتب في الموضوع: «حذف حسابي». سنردّ عليك لتأكيد الطلب، ثم نحذف حسابك خلال <strong>30 يومًا</strong> (وغالبًا خلال يومَي عمل). إذا لم نتمكّن من التحقق من أن الرسالة وصلت من بريدك، سنرسل إليك رمزًا لمرة واحدة ونطلب منك إعادته في ردّك.</p>
+<h2>ما الذي يُحذف</h2>
+<p>حسابك، وملفك الشخصي، وأساسيات أموالك، وحساباتك، والكشوف وملفاتها، والمعاملات، والفئات، والقواعد، والميزانيات، والأهداف، والاشتراكات، والتقارير الشهرية، ومحادثاتك مع راشد، والإشعارات، ورسائل الدعم، وسجلات الموافقة.</p>
+<h2>ما الذي نحتفظ به، ولأي مدة</h2>
+<ul>
+<li><strong>سجلات الشراء</strong> التي يفرض القانون الاحتفاظ بها لأغراض المحاسبة، بعد فصلها عنك فلا ترتبط بك.</li>
+<li><strong>النسخ الاحتياطية المشفّرة</strong> تُستبدل تلقائيًا خلال 30 يومًا.</li>
+<li><strong>عيّنات الكشوف المموّهة</strong> التي اخترت إرسالها إلينا تُحذف بعد 30 يومًا على الأكثر.</li>
+</ul>
+<h2>رصيد بلس</h2>
+<p>حذف الحساب <strong>لا يُلغي</strong> اشتراكك في المتجر. إذا كان لديك رصيد بلس، فتأكد من إلغائه في App Store أو Google Play حتى لا تُحاسَب:</p>
+<ul>
+<li>App Store: الإعدادات ← اسمك ← الاشتراكات (<a dir="ltr" href="https://apps.apple.com/account/subscriptions">https://apps.apple.com/account/subscriptions</a>)</li>
+<li>Google Play: Google Play ← الملف الشخصي ← المدفوعات والاشتراكات ← الاشتراكات (<a dir="ltr" href="https://play.google.com/store/account/subscriptions">https://play.google.com/store/account/subscriptions</a>)</li>
+</ul>
+<h2>تواصل معنا</h2>
+<p>Anan Technology LLC · 1630 NW 19th St Unit 710, Miami, FL 33125-1879، الولايات المتحدة للخصوصية والدعم: <a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a></p>
+  </article>
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>رصيد · Raseed</strong> · Anan Technology LLC · ميامي، فلوريدا، الولايات المتحدة</p>
+      <p><a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>سياسة الخصوصية · Raseed</title>
+<meta name="description" content="سياسة الخصوصية for Raseed — رصيد: Budget &amp; Spending."/>
+<style>
+  :root {
+    --bg: #F7F3EA; --card: #FFFFFF; --text: #10231D; --muted: #5B6A63;
+    --border: #E4DCCB; --soft: #F1ECE1; --primary: #0E5A47; --primary-ink: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, sans-serif;
+    font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  .site-header { border-bottom: 1px solid var(--border); background: rgba(247, 243, 234, .92);
+    position: sticky; top: 0; backdrop-filter: blur(8px); z-index: 10; }
+  .header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; }
+  .brand-mark { width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: var(--primary-ink);
+    display: grid; place-items: center; font-size: 18px; font-weight: 800; line-height: 1; flex: none; }
+  .brand-name { font-size: 17px; letter-spacing: -.2px; }
+  .nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .nav a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 650; padding: 7px 10px; border-radius: 999px; }
+  .nav a:hover { color: var(--text); background: var(--soft); }
+  .nav a[aria-current="page"] { color: var(--primary); background: #E7F0EC; }
+  .nav a.lang-switch { color: var(--primary); border: 1px solid var(--border); background: var(--card); }
+  main { padding: 36px 0 48px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 34px 38px;
+    box-shadow: 0 10px 30px rgba(16, 35, 29, .05); }
+  h1 { font-size: clamp(26px, 4vw, 34px); line-height: 1.25; letter-spacing: -.5px; margin: 0 0 8px; }
+  h2 { font-size: 20px; line-height: 1.35; margin: 30px 0 10px; letter-spacing: -.2px; }
+  h3 { font-size: 17px; margin: 22px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px; padding-inline-start: 24px; }
+  li { margin: 6px 0; }
+  a { color: var(--primary); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+    background: var(--soft); padding: 1px 5px; border-radius: 6px; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+  .table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--border); border-radius: 14px; }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; line-height: 1.55; }
+  th { text-align: start; background: var(--bg); font-size: 12.5px; letter-spacing: .2px; text-transform: uppercase; color: var(--muted); }
+  th, td { padding: 11px 13px; vertical-align: top; border-bottom: 1px solid var(--soft); }
+  tr:last-child td { border-bottom: 0; }
+  .hero { text-align: center; padding: 20px 0 6px; }
+  .hero p { color: var(--muted); max-width: 640px; margin: 0 auto 22px; }
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 24px 0 8px; text-align: start; }
+  .link-card { display: block; text-decoration: none; color: var(--text); background: var(--bg);
+    border: 1px solid var(--border); border-radius: 16px; padding: 18px 18px; }
+  .link-card:hover { border-color: var(--primary); }
+  .link-card strong { display: block; color: var(--primary); font-size: 16px; margin-bottom: 2px; }
+  .link-card span { color: var(--muted); font-size: 13.5px; }
+  .lang-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+  .pill { display: inline-block; background: var(--primary); color: var(--primary-ink); text-decoration: none;
+    font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; }
+  .site-footer { border-top: 1px solid var(--border); padding: 24px 0 34px; color: var(--muted); font-size: 13px; text-align: center; }
+  .site-footer p { margin: 4px 0; }
+  @media (max-width: 620px) {
+    .card { padding: 24px 20px; border-radius: 18px; }
+    .header-row { padding-top: 10px; padding-bottom: 10px; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" dir="rtl">
+        <span class="brand-mark" aria-hidden="true">ر</span>
+        <span class="brand-name">رصيد · Raseed</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../ar/privacy.html" aria-current="page">سياسة الخصوصية</a>
+        <a href="../ar/terms.html">شروط الاستخدام</a>
+        <a href="../ar/delete-account.html">حذف الحساب</a>
+        <a class="lang-switch" href="../privacy.html" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+<main class="wrap">
+  <article class="card">
+<h1>سياسة الخصوصية لتطبيق رصيد — الإصدار 1.3 (6 ديسمبر 2026)</h1>
+<h2>1. من نحن (المسؤول عن المعالجة)</h2>
+<p>يقدّم تطبيق رصيد <strong>Anan Technology LLC</strong>، وهي شركة ذات مسؤولية محدودة مسجّلة في الولايات المتحدة في 1630 NW 19th St Unit 710, Miami, FL 33125-1879، ميامي، فلوريدا، الولايات المتحدة. نحن من يحدد كيفية استخدام بياناتك الشخصية والغرض منه، لذلك نحن <strong>المسؤول عن المعالجة</strong> وفق قانون حماية خصوصية البيانات الشخصية في قطر (القانون رقم 13 لسنة 2016).</p>
+<p>للتواصل بشأن الخصوصية والدعم: <strong><a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a></strong>.</p>
+<h2>2. ما هو رصيد</h2>
+<p>أداة ميزانية للقراءة فقط. لا ينقل الأموال، ولا يدخل إلى حسابك البنكي، ولا يطلب أبدًا كلمات مرور البنك أو الأرقام السرية أو رموز التحقق أو أرقام البطاقات. أنت تختار ما ترفعه.</p>
+<h2>3. ما نجمعه ولماذا ومدة الاحتفاظ به</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>البيانات</th><th>الغرض</th><th>الأساس</th><th>مدة الاحتفاظ</th></tr></thead>
+<tbody><tr><td>البريد الإلكتروني؛ معرّف تسجيل الدخول عبر Apple أو Google</td><td>حسابك ورموز تسجيل الدخول</td><td>العقد</td><td>حتى تحذف حسابك</td></tr><tr><td>الاسم واللغة وخيارات العرض</td><td>حسابك</td><td>العقد</td><td>حتى تحذف حسابك</td></tr><tr><td>الأساسيات المالية التي تكتبها (الدخل، يوم الراتب، السكن، دعم الأسرة، الأبناء في المدارس — كلها اختيارية)</td><td>اقتراحات الميزانية والتنبيهات</td><td>العقد / اختيارك</td><td>حتى تغيّرها أو تحذفها</td></tr><tr><td>ملفات كشوف الحساب التي ترفعها (PDF وCSV وExcel والصور)</td><td>قراءة معاملاتك</td><td>العقد</td><td><strong>تُحذف بعد نحو 24 ساعة من قراءتها</strong>، إلا إذا اخترت «الاحتفاظ بملفات الكشوف بعد القراءة». ملفات الكشوف التي تتعذّر قراءتها تُحذف بعد 24 ساعة من الفشل؛ والكشوف التي تتجاهلها تُحذف فورًا؛ والرفع الذي لا يكتمل (مثل كلمة مرور لم تُدخل) يُحذف بعد 3 أيام</td></tr><tr><td>كلمات مرور ملفات PDF</td><td>فتح الكشف المقفل مرة واحدة</td><td>العقد</td><td><strong>لا تُخزَّن أبدًا</strong> — تُستخدم مرة واحدة في الذاكرة</td></tr><tr><td>المعاملات والفئات والقواعد والتقسيمات والميزانيات والأهداف والاشتراكات والتقارير الشهرية</td><td>تقرير الأرباح والخسائر والميزات</td><td>العقد</td><td>حتى تحذفها أو تحذف حسابك</td></tr><tr><td>أرقام الحسابات</td><td>التمييز بين حساباتك</td><td>العقد</td><td><strong>آخر 4 أرقام فقط</strong></td></tr><tr><td>محادثات راشد (رصيد بلس)</td><td>المحادثة التي طلبتها</td><td>موافقتك (الذكاء الاصطناعي)</td><td>حتى تحذفها أو تحذف حسابك</td></tr><tr><td>عيّنة مموّهة من الكشف (فقط إذا ضغطت «أرسل عيّنة» بعد تعذّر القراءة)</td><td>إصلاح قراءة كشوف بنكك</td><td>موافقتك</td><td>30 يومًا. تحتوي على تخطيط الكشف فقط مع استبدال الأسماء والتجّار وأرقام الحسابات والمبالغ</td></tr><tr><td>رسائل الدعم (والكشف فقط إذا اخترت إرفاقه)</td><td>مساعدتك</td><td>العقد</td><td>سنتان بعد إغلاق الطلب</td></tr><tr><td>سجلّ الموافقات (ما اخترته ومتى وأي إصدار)</td><td>إثبات اختياراتك (وفق القانون)</td><td>التزام قانوني</td><td>ما دام حسابك قائمًا، وتُحذف مع حسابك</td></tr><tr><td>سجلات الشراء من App Store وGoogle Play</td><td>خطة رصيد بلس</td><td>العقد / التزام محاسبي</td><td>بالقدر الذي تتطلبه المحاسبة؛ ولا تبقى مرتبطة بك بعد حذف حسابك</td></tr><tr><td>رمز الإشعارات</td><td>إرسال الإشعارات التي فعّلتها</td><td>العقد</td><td>حتى تسجّل الخروج أو توقف الإشعارات أو يتوقف الرمز عن العمل</td></tr><tr><td>تقارير الأعطال (نوع الخطأ وموضعه في الشيفرة؛ بلا مبالغ أو تجّار أو أسماء أو عناوين بريد)</td><td>إصلاح الأعطال</td><td>مصلحة مشروعة</td><td>30 يومًا</td></tr><tr><td>سجلات الخادم (معرّفات وأعداد فقط، بلا محتوى مالي)</td><td>الأمان وحل المشكلات</td><td>مصلحة مشروعة</td><td>7 أيام</td></tr><tr><td>سجلات استخدام الذكاء الاصطناعي (الميزة، النموذج، عدد الكلمات المعالَجة، التكلفة — بلا محتوى الرسائل)</td><td>ضبط تكلفة الذكاء الاصطناعي</td><td>مصلحة مشروعة</td><td>12 شهرًا</td></tr></tbody>
+</table></div>
+<p>لا نطلب ولا نجمع <strong>الديانة أو الحالة الصحية أو الحالة الاجتماعية أو الجنسية</strong>. أداة الزكاة مجرد حاسبة.</p>
+<h2>4. اختياراتك (الموافقة)</h2>
+<p>في شاشة «قبل أن تبدأ» تتخذ ثلاثة اختيارات منفصلة: الشروط والخصوصية (إلزامي)، والسماح لراشد باستخدام معاملاتك (اختياري، الذكاء الاصطناعي)، والنصائح والعروض (اختياري، غير مفعّل). يمكنك تغيير الاختيارين الاختياريين في أي وقت من <strong>المزيد ← الذكاء الاصطناعي وراشد</strong> و<strong>المزيد ← الإشعارات</strong>؛ ويُسجَّل كل تغيير بتاريخه وإصداره. إيقاف الذكاء الاصطناعي لا يلغي أي ميزة مجانية.</p>
+<h2>5. الذكاء الاصطناعي (راشد)</h2>
+<p>فقط إذا سمحت بذلك، يتلقى مزوّد الذكاء الاصطناعي ما هو مذكور في شاشة <strong>ما يراه راشد</strong>: اسمك الأول، واللغة، والمجاميع الشهرية، ومجاميع الفئات، وآخر 40 معاملة (التاريخ، اسم التاجر بعد التنظيف، المبلغ، الفئة)، وأسماء حساباتك المختصرة مع آخر 4 أرقام والأرصدة، والميزانية، والأهداف، والاشتراكات. لا يتلقى أبدًا كلمات المرور أو أرقام الحسابات الكاملة أو أوصاف البنك الأصلية أو بريدك أو هاتفك أو ملفات كشوفك. تمرّ الطلبات عبر <strong>OpenRouter</strong> إلى مزوّد النموذج المختار لراشد عبر OpenRouter، مع إعداد يمنع المزوّدين من <strong>تخزين بياناتك أو التدريب عليها</strong>. إذا تعذّر الوصول إلى OpenRouter، يعمل راشد على خادمنا الخاص (بلا طرف ثالث). قبل أن يصلك أي رد من راشد (ونص تقريرك الشهري)، يفحصه نموذج آلي ثانٍ بالإعدادات نفسها للتأكد من أنه ليس نصيحة استثمارية؛ وإذا عُدِّل الرد أو استُبدل، يُحتفظ بالرد الأصلي <strong>90 يومًا</strong> ليتمكن المالك من مراجعة صحة الفحص، ويُحذف قبل ذلك إذا حذفت المحادثة. المحادثة الصوتية مع راشد تتعرّف على الكلام <strong>على هاتفك</strong>؛ ولا يُرسَل إلا النص المتعرَّف عليه، تمامًا كالرسالة المكتوبة.</p>
+<h2>6. من يعالج البيانات نيابة عنا (المعالِجون)</h2>
+<p>لا نبيع بياناتك أبدًا ولا نستخدمها للإعلانات. تعالج الشركات التالية البيانات نيابة عنا وللغرض المذكور فقط:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>المعالِج</th><th>ما يقوم به</th><th>ما يمكنه رؤيته</th><th>المكان</th></tr></thead>
+<tbody><tr><td><strong>Cloudflare, Inc.</strong></td><td>الاتصال الآمن بين التطبيق وخادمنا (Cloudflare Tunnel)، وخدمة DNS، وتوجيه بريد الرفع</td><td>كل البيانات المتبادلة بين التطبيق وخادمنا <strong>أثناء نقلها</strong>، بما فيها الملفات المرفوعة وكلمة مرور PDF التي تكتبها (تفك Cloudflare التشفير وتعيده عند حافة شبكتها)؛ والرسائل التي ترسلها إلى عنوان الرفع الخاص بك</td><td>شبكة عالمية</td></tr><tr><td><strong>Expo (650 Industries, Inc.)</strong> — خدمة إشعارات Expo</td><td>إيصال الإشعارات</td><td>رمز الإشعارات ونص الإشعار (افتراضيًا دون مبالغ أو أسماء تجّار)</td><td>الولايات المتحدة</td></tr><tr><td><strong>Apple Inc.</strong> و<strong>Google LLC</strong></td><td>تسجيل الدخول عبر Apple أو Google؛ مشتريات App Store وGoogle Play؛ إيصال الإشعارات (APNs / FCM)</td><td>معرّف الدخول والبريد (إن استخدمتهما)، وسجلات الشراء، ونص الإشعار</td><td>الولايات المتحدة ومناطقهما</td></tr><tr><td><strong>OpenRouter, Inc.</strong> ومزوّد (أو مزوّدو) النماذج الذين يوجّه إليهم — فقط إذا سمحت بالذكاء الاصطناعي</td><td>كتابة ردود راشد ونص تقريرك الشهري</td><td>البيانات المذكورة في البند 5</td><td>الولايات المتحدة والدول التي تعالج فيها تلك الجهات البيانات</td></tr><tr><td><strong>Google LLC (Gmail SMTP)</strong></td><td>إرسال رموز الدخول ورسائل الخدمة</td><td>بريدك الإلكتروني والرمز</td><td>الولايات المتحدة</td></tr><tr><td><strong>تخزين النسخ الاحتياطية المشفّرة خارج الخادم</strong></td><td>حفظ النسخ الاحتياطية المشفّرة</td><td>ملفات مشفّرة فقط (لا يمكنه قراءتها)</td><td>الولايات المتحدة</td></tr></tbody>
+</table></div>
+<p>تُرسَل تقارير الأعطال إلى خادم تقارير الأعطال الخاص بنا، لا إلى طرف ثالث.</p>
+<h2>7. مكان تخزين بياناتك (النقل عبر الحدود)</h2>
+<p>تُخزَّن بياناتك على <strong>خادمنا الخاص في الولايات المتحدة</strong>، أي <strong>خارج قطر</strong>، مشفّرة أثناء النقل وعلى القرص، مع نسخ احتياطية مشفّرة (تُحفظ أيضًا في الولايات المتحدة). قد يعالج المعالِجون المذكورون أعلاه البيانات في الدول المبيّنة. بموافقتك في شاشة «قبل أن تبدأ» تكون قد أُبلغت بهذا النقل ووافقت عليه؛ ولا ننقل البيانات إلا وفق الضمانات التي يتطلبها القانون.</p>
+<h2>8. حقوقك (وفق قانون حماية خصوصية البيانات الشخصية)</h2>
+<p>يمكنك في أي وقت:</p>
+<ul>
+<li><strong>الاطلاع</strong> على بياناتك و<strong>تنزيلها</strong> (المزيد ← الخصوصية والبيانات ← تنزيل بياناتي)؛</li>
+<li><strong>تصحيحها</strong> (بتعديلها في التطبيق)؛</li>
+<li><strong>حذف</strong> ملفات الكشوف، أو كل بياناتك، أو <strong>حسابك بالكامل من داخل التطبيق</strong> (المزيد ← الخصوصية والبيانات ← حذف حسابي) — ويُلغى معه أيضًا ربط تسجيل الدخول عبر Apple. تُزال البيانات المحذوفة من نسخنا الاحتياطية خلال 30 يومًا؛</li>
+<li><strong>سحب</strong> موافقتك (الذكاء الاصطناعي، النصائح والعروض) و<strong>الاعتراض</strong> على المعالجة؛</li>
+<li>أن تُبلَّغ بأي <strong>اختراق</strong> يُحتمل أن يضرّك؛</li>
+<li><strong>تقديم شكوى</strong> إلى الجهة المختصة في قطر — إدارة الحوكمة والضمان السيبراني الوطني في الوكالة الوطنية للأمن السيبراني.</li>
+</ul>
+<p>إذا لم تتمكن من استخدام التطبيق، راسلنا على <a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a> أو استخدم صفحة حذف الحساب <strong><a dir="ltr" href="https://almasriprojects.github.io/raseed-legal/ar/delete-account">https://almasriprojects.github.io/raseed-legal/ar/delete-account</a></strong>. نردّ خلال <strong>30 يومًا</strong>، وقد نطلب منك تأكيد الطلب من البريد المرتبط بحسابك.</p>
+<p>حذف حسابك لا يلغي اشتراك رصيد بلس — ألغه أولًا من إعدادات App Store أو Google Play.</p>
+<h2>9. الأمان</h2>
+<p>قواعد وصول على مستوى الصفوف في كل جدول، وقفل للتطبيق (Face ID أو رمز PIN لا يُرسَل إلينا أبدًا)، وحذف الملفات بعد قراءتها، وعدم تخزين كلمات المرور، ونسخ احتياطية مشفّرة، ووصول المالك إلى البيانات التشغيلية فقط (لا يرى أبدًا معاملاتك أو أهدافك أو محادثاتك). إذا وقع اختراق يُحتمل أن يضرّك، نبلغك ونبلغ إدارة الحوكمة والضمان السيبراني الوطني <strong>خلال 72 ساعة</strong>.</p>
+<h2>10. الأطفال</h2>
+<p>رصيد مخصّص للبالغين (<strong>18 عامًا فأكثر</strong>). لا نجمع عن قصد بيانات أي شخص دون 18 عامًا.</p>
+<h2>11. التغييرات</h2>
+<p>عندما تتغير هذه السياسة تغييرًا يتطلب موافقتك، يعرض التطبيق شاشة <strong>تحديث الشروط</strong> ويطلب موافقتك من جديد، ويُسجَّل الإصدار الذي وافقت عليه.</p>
+<p>الإصدار 1.3 · 6 ديسمبر 2026 · قانون ولاية فلوريدا، الولايات المتحدة (انظر الشروط)</p>
+  </article>
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>رصيد · Raseed</strong> · Anan Technology LLC · ميامي، فلوريدا، الولايات المتحدة</p>
+      <p><a dir="ltr" href="mailto:privacy@ananalmasri.com">privacy@ananalmasri.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
